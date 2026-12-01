@@ -9,8 +9,8 @@
 // CONFIGURATION
 // ==========================================
 
-const char* WIFI_SSID = "YOUR_SSID";
-const char* WIFI_PASSWORD = "YOUR_PASSWORD";
+const char* WIFI_SSID = "TANKIQ";
+const char* WIFI_PASSWORD = "12345678";
 
 const char* MQTT_SERVER = "broker.hivemq.com";
 const int MQTT_PORT = 1883;
